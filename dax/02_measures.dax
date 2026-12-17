@@ -1,0 +1,171 @@
+// =====================================================================
+// RetailLens - DAX measures
+// Create an empty table "_Measures" (Enter data > OK) and add every
+// measure to it, organised in display folders shown in [brackets].
+// =====================================================================
+
+// ------------------------------------------------------------------
+// [01 Base]
+// ------------------------------------------------------------------
+Total Sales = SUM ( FactSales[SalesAmount] )
+
+Total Cost = SUM ( FactSales[CostAmount] )
+
+Total Profit = SUM ( FactSales[Profit] )
+
+Profit Margin % = DIVIDE ( [Total Profit], [Total Sales] )
+
+Total Orders = DISTINCTCOUNT ( FactSales[OrderID] )
+
+Units Sold = SUM ( FactSales[Quantity] )
+
+Avg Order Value = DIVIDE ( [Total Sales], [Total Orders] )
+
+Active Customers = DISTINCTCOUNT ( FactSales[CustomerID] )
+
+Gross Sales = SUMX ( FactSales, FactSales[Quantity] * FactSales[UnitPrice] )
+
+Discount Amount = [Gross Sales] - [Total Sales]
+
+Avg Discount % = DIVIDE ( [Discount Amount], [Gross Sales] )   // weighted by value
+
+// ------------------------------------------------------------------
+// [02 Time Intelligence]   (needs DimDate marked as date table)
+// ------------------------------------------------------------------
+Sales PY = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+
+Sales YoY % = DIVIDE ( [Total Sales] - [Sales PY], [Sales PY] )
+
+Profit PY = CALCULATE ( [Total Profit], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+
+Profit YoY % = DIVIDE ( [Total Profit] - [Profit PY], [Profit PY] )
+
+Sales MTD = TOTALMTD ( [Total Sales], DimDate[Date] )
+
+Sales QTD = TOTALQTD ( [Total Sales], DimDate[Date] )
+
+Sales YTD = TOTALYTD ( [Total Sales], DimDate[Date] )
+
+Sales YTD PY = CALCULATE ( [Sales YTD], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+
+Sales PM = CALCULATE ( [Total Sales], DATEADD ( DimDate[Date], -1, MONTH ) )
+
+Sales MoM % = DIVIDE ( [Total Sales] - [Sales PM], [Sales PM] )
+
+Sales Rolling 3M Avg =
+DIVIDE (
+    CALCULATE ( [Total Sales], DATESINPERIOD ( DimDate[Date], MAX ( DimDate[Date] ), -3, MONTH ) ),
+    3
+)
+
+// orders counted by the date they were shipped (inactive relationship)
+Orders by Ship Date =
+CALCULATE ( [Total Orders], USERELATIONSHIP ( FactSales[ShipDate], DimDate[Date] ) )
+
+// ------------------------------------------------------------------
+// [03 Targets]   (targets exist for 2025, monthly by region)
+// ------------------------------------------------------------------
+Sales Target = SUM ( SalesTargets[SalesTarget] )
+
+Target Achievement % =
+IF ( NOT ISBLANK ( [Sales Target] ), DIVIDE ( [Total Sales], [Sales Target] ) )
+
+Variance to Target = IF ( NOT ISBLANK ( [Sales Target] ), [Total Sales] - [Sales Target] )
+
+Target Status =
+SWITCH (
+    TRUE (),
+    ISBLANK ( [Sales Target] ), BLANK (),
+    [Target Achievement %] >= 1, "Target Met",
+    [Target Achievement %] >= 0.95, "Near Target",
+    "Below Target"
+)
+
+// ------------------------------------------------------------------
+// [04 Products]
+// ------------------------------------------------------------------
+Product Profit Rank =
+IF (
+    HASONEVALUE ( DimProduct[ProductName] ),
+    RANKX ( ALL ( DimProduct[ProductName] ), [Total Profit], , DESC, DENSE )
+)
+
+Selected Top N = SELECTEDVALUE ( 'Top N'[Value], 5 )
+
+Top N Products Profit =
+IF ( [Product Profit Rank] <= [Selected Top N], [Total Profit] )
+
+Category Sales Share % =
+DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALL ( DimProduct[Category] ) ) )
+
+Loss-Making Lines % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( FactSales ), FactSales[Profit] < 0 ),
+    COUNTROWS ( FactSales )
+)
+
+// ------------------------------------------------------------------
+// [05 Customers]
+// ------------------------------------------------------------------
+// customers whose first-ever purchase falls inside the selected period
+New Customers =
+VAR PeriodStart = MIN ( DimDate[Date] )
+VAR PeriodEnd = MAX ( DimDate[Date] )
+RETURN
+    COUNTROWS (
+        FILTER (
+            VALUES ( FactSales[CustomerID] ),
+            VAR FirstPurchase = CALCULATE ( MIN ( FactSales[OrderDate] ), ALL ( DimDate ) )
+            RETURN FirstPurchase >= PeriodStart && FirstPurchase <= PeriodEnd
+        )
+    )
+
+Returning Customers = [Active Customers] - [New Customers]
+
+Repeat Customer % =
+DIVIDE (
+    COUNTROWS (
+        FILTER ( VALUES ( FactSales[CustomerID] ), CALCULATE ( DISTINCTCOUNT ( FactSales[OrderID] ) ) > 1 )
+    ),
+    [Active Customers]
+)
+
+Sales per Customer = DIVIDE ( [Total Sales], [Active Customers] )
+
+// ------------------------------------------------------------------
+// [06 Channel & Returns]
+// ------------------------------------------------------------------
+Online Sales = CALCULATE ( [Total Sales], FactSales[Channel] = "Online" )
+
+Online Sales % = DIVIDE ( [Online Sales], [Total Sales] )
+
+Returned Lines = CALCULATE ( COUNTROWS ( FactSales ), FactSales[IsReturned] = TRUE () )
+
+Return Rate % = DIVIDE ( [Returned Lines], COUNTROWS ( FactSales ) )
+
+Returned Sales Value = CALCULATE ( [Total Sales], FactSales[IsReturned] = TRUE () )
+
+Avg Days to Ship =
+AVERAGEX (
+    FILTER ( FactSales, FactSales[Channel] = "Online" ),
+    DATEDIFF ( FactSales[OrderDate], FactSales[ShipDate], DAY )
+)
+
+// ------------------------------------------------------------------
+// [07 Formatting helpers]  (titles, labels, colours for conditional formatting)
+// ------------------------------------------------------------------
+Dynamic Title =
+"Sales Overview - "
+    & IF (
+        ISFILTERED ( DimRegion[Region] ),
+        CONCATENATEX ( VALUES ( DimRegion[Region] ), DimRegion[Region], ", " ),
+        "All Regions"
+    )
+    & " | " & IF ( HASONEVALUE ( DimDate[Year] ), VALUES ( DimDate[Year] ), "2024-2025" )
+
+Sales YoY Label = FORMAT ( [Sales YoY %], "▲ 0.0%;▼ 0.0%;0.0%" ) & " vs last year"
+
+Margin Colour = IF ( [Profit Margin %] < 0.10, "#C62828", "#2E7D32" )
+
+Target Colour =
+SWITCH ( [Target Status], "Target Met", "#2E7D32", "Near Target", "#F9A825", "Below Target", "#C62828" )

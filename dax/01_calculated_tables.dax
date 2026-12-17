@@ -1,0 +1,35 @@
+// =====================================================================
+// RetailLens - calculated tables
+// Modeling > New table, paste one block at a time
+// =====================================================================
+
+// ---------- Date table (then: Table tools > Mark as date table > Date) ----------
+DimDate =
+VAR MinDate = DATE ( 2024, 1, 1 )
+VAR MaxDate = DATE ( 2025, 12, 31 )
+RETURN
+    ADDCOLUMNS (
+        CALENDAR ( MinDate, MaxDate ),
+        "Year", YEAR ( [Date] ),
+        "Quarter", "Q" & QUARTER ( [Date] ),
+        "Month No", MONTH ( [Date] ),
+        "Month", FORMAT ( [Date], "MMM" ),          // sort by Month No
+        "Year-Month", FORMAT ( [Date], "YYYY-MM" ),
+        "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+        "Weekday No", WEEKDAY ( [Date], 2 ),          // Mon = 1
+        "Weekday", FORMAT ( [Date], "ddd" ),          // sort by Weekday No
+        "Day Type", IF ( WEEKDAY ( [Date], 2 ) > 5, "Weekend", "Weekday" ),
+        "Is Festive Season", IF ( MONTH ( [Date] ) IN { 10, 11 }, "Festive (Oct-Nov)", "Regular" )
+    )
+
+// ---------- Region dimension (connects FactSales and SalesTargets) ----------
+DimRegion =
+DATATABLE (
+    "Region", STRING,
+    "Region Sort", INTEGER,
+    { { "North", 1 }, { "South", 2 }, { "West", 3 }, { "East", 4 } }
+)
+
+// ---------- What-if parameter for Top N visuals ----------
+// (or create it with Modeling > New parameter > Numeric range 3..15, increment 1, default 5)
+'Top N' = GENERATESERIES ( 3, 15, 1 )
