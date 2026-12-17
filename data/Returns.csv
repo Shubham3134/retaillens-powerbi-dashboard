@@ -1,0 +1,1533 @@
+OrderID,OrderLine,ReturnReason
+100007,1,Damaged in Transit
+100012,1,Changed Mind
+100028,2,Size/Fit Issue
+100052,1,Changed Mind
+100070,1,Changed Mind
+100145,1,Changed Mind
+100147,1,Changed Mind
+100153,1,Size/Fit Issue
+100207,1,Not as Described
+100259,3,Size/Fit Issue
+100262,3,Changed Mind
+100269,3,Not as Described
+100274,1,Defective
+100310,1,Changed Mind
+100316,1,Changed Mind
+100323,1,Damaged in Transit
+100357,2,Changed Mind
+100380,2,Not as Described
+100403,1,Changed Mind
+100425,3,Damaged in Transit
+100436,2,Size/Fit Issue
+100471,1,Not as Described
+100494,2,Size/Fit Issue
+100523,1,Changed Mind
+100539,4,Damaged in Transit
+100547,2,Not as Described
+100573,1,Size/Fit Issue
+100583,1,Not as Described
+100627,1,Not as Described
+100652,2,Size/Fit Issue
+100664,1,Damaged in Transit
+100698,1,Not as Described
+100727,3,Not as Described
+100729,3,Not as Described
+100766,3,Size/Fit Issue
+100768,1,Defective
+100776,1,Not as Described
+100780,2,Changed Mind
+100825,1,Defective
+100829,1,Changed Mind
+100833,1,Damaged in Transit
+100836,2,Changed Mind
+100845,2,Not as Described
+100851,1,Size/Fit Issue
+100885,1,Changed Mind
+100894,1,Damaged in Transit
+100898,1,Not as Described
+100938,2,Size/Fit Issue
+100969,1,Changed Mind
+100972,2,Damaged in Transit
+100986,1,Damaged in Transit
+101008,1,Damaged in Transit
+101036,2,Damaged in Transit
+101064,1,Defective
+101069,1,Damaged in Transit
+101088,3,Size/Fit Issue
+101124,1,Defective
+101131,3,Defective
+101142,2,Damaged in Transit
+101160,1,Changed Mind
+101170,2,Damaged in Transit
+101193,1,Size/Fit Issue
+101194,2,Damaged in Transit
+101195,2,Defective
+101205,1,Changed Mind
+101237,1,Changed Mind
+101245,1,Not as Described
+101258,1,Size/Fit Issue
+101259,1,Damaged in Transit
+101276,1,Damaged in Transit
+101303,1,Size/Fit Issue
+101313,1,Defective
+101329,1,Changed Mind
+101333,3,Defective
+101431,1,Not as Described
+101431,2,Not as Described
+101450,1,Size/Fit Issue
+101465,1,Defective
+101483,1,Changed Mind
+101509,1,Changed Mind
+101518,2,Changed Mind
+101536,2,Changed Mind
+101538,1,Changed Mind
+101543,2,Size/Fit Issue
+101575,1,Changed Mind
+101591,3,Changed Mind
+101613,1,Not as Described
+101648,2,Not as Described
+101651,1,Size/Fit Issue
+101679,2,Changed Mind
+101768,3,Not as Described
+101773,2,Not as Described
+101778,1,Size/Fit Issue
+101818,1,Damaged in Transit
+101847,2,Not as Described
+101869,1,Not as Described
+101915,1,Damaged in Transit
+101934,2,Changed Mind
+101942,2,Size/Fit Issue
+101976,2,Size/Fit Issue
+101976,3,Changed Mind
+101983,1,Damaged in Transit
+101988,1,Changed Mind
+101997,1,Defective
+102028,1,Damaged in Transit
+102101,2,Defective
+102128,1,Damaged in Transit
+102149,1,Damaged in Transit
+102163,1,Damaged in Transit
+102171,4,Not as Described
+102197,1,Damaged in Transit
+102200,3,Size/Fit Issue
+102204,1,Changed Mind
+102255,1,Changed Mind
+102264,2,Size/Fit Issue
+102278,3,Size/Fit Issue
+102281,1,Not as Described
+102345,1,Damaged in Transit
+102378,1,Damaged in Transit
+102428,3,Changed Mind
+102462,1,Size/Fit Issue
+102468,1,Defective
+102479,1,Changed Mind
+102490,3,Not as Described
+102506,1,Damaged in Transit
+102524,2,Changed Mind
+102547,3,Not as Described
+102585,2,Damaged in Transit
+102615,1,Not as Described
+102618,2,Changed Mind
+102629,1,Not as Described
+102641,1,Size/Fit Issue
+102655,1,Size/Fit Issue
+102700,2,Defective
+102743,1,Size/Fit Issue
+102764,1,Changed Mind
+102771,2,Not as Described
+102791,1,Changed Mind
+102791,3,Size/Fit Issue
+102815,1,Not as Described
+102824,1,Size/Fit Issue
+102831,1,Changed Mind
+102860,1,Changed Mind
+102865,3,Changed Mind
+102868,1,Defective
+102901,1,Changed Mind
+102918,2,Defective
+102924,1,Size/Fit Issue
+102939,1,Size/Fit Issue
+103008,4,Not as Described
+103044,1,Damaged in Transit
+103082,1,Not as Described
+103094,1,Size/Fit Issue
+103105,2,Defective
+103109,1,Size/Fit Issue
+103127,4,Not as Described
+103128,1,Changed Mind
+103172,2,Changed Mind
+103189,1,Changed Mind
+103190,1,Changed Mind
+103198,1,Changed Mind
+103200,1,Not as Described
+103208,1,Size/Fit Issue
+103210,1,Not as Described
+103224,1,Defective
+103229,2,Changed Mind
+103230,2,Not as Described
+103240,2,Size/Fit Issue
+103248,2,Damaged in Transit
+103262,2,Defective
+103307,1,Changed Mind
+103314,1,Not as Described
+103316,1,Defective
+103336,2,Not as Described
+103345,1,Not as Described
+103348,2,Defective
+103367,1,Damaged in Transit
+103384,1,Not as Described
+103410,1,Size/Fit Issue
+103424,1,Not as Described
+103429,1,Size/Fit Issue
+103438,1,Size/Fit Issue
+103448,2,Changed Mind
+103464,2,Damaged in Transit
+103477,1,Damaged in Transit
+103573,1,Changed Mind
+103589,1,Defective
+103591,1,Changed Mind
+103612,1,Size/Fit Issue
+103615,3,Changed Mind
+103629,1,Changed Mind
+103708,2,Not as Described
+103738,2,Not as Described
+103740,1,Size/Fit Issue
+103754,1,Size/Fit Issue
+103766,2,Not as Described
+103773,1,Size/Fit Issue
+103781,1,Changed Mind
+103801,2,Changed Mind
+103836,1,Size/Fit Issue
+103855,3,Damaged in Transit
+103899,2,Not as Described
+103943,1,Not as Described
+103970,1,Size/Fit Issue
+103992,1,Not as Described
+103995,2,Size/Fit Issue
+104017,4,Not as Described
+104038,4,Not as Described
+104065,1,Size/Fit Issue
+104102,3,Changed Mind
+104108,3,Not as Described
+104129,1,Not as Described
+104145,2,Size/Fit Issue
+104146,1,Changed Mind
+104168,1,Size/Fit Issue
+104173,1,Size/Fit Issue
+104174,1,Changed Mind
+104252,2,Changed Mind
+104257,1,Size/Fit Issue
+104269,2,Size/Fit Issue
+104269,3,Size/Fit Issue
+104307,1,Size/Fit Issue
+104328,3,Damaged in Transit
+104343,2,Size/Fit Issue
+104363,1,Not as Described
+104407,1,Defective
+104411,1,Damaged in Transit
+104435,1,Changed Mind
+104440,3,Not as Described
+104452,1,Damaged in Transit
+104454,1,Defective
+104466,2,Defective
+104472,2,Changed Mind
+104497,1,Defective
+104517,1,Not as Described
+104517,2,Not as Described
+104525,2,Not as Described
+104537,1,Damaged in Transit
+104582,4,Size/Fit Issue
+104596,1,Defective
+104600,2,Size/Fit Issue
+104616,2,Not as Described
+104626,3,Changed Mind
+104697,1,Damaged in Transit
+104708,3,Damaged in Transit
+104711,3,Changed Mind
+104729,1,Size/Fit Issue
+104733,1,Size/Fit Issue
+104737,1,Changed Mind
+104760,1,Size/Fit Issue
+104797,1,Size/Fit Issue
+104803,1,Defective
+104848,1,Size/Fit Issue
+104858,1,Changed Mind
+104867,2,Damaged in Transit
+104912,1,Defective
+104938,2,Not as Described
+104950,2,Damaged in Transit
+104974,2,Changed Mind
+104984,2,Changed Mind
+105018,1,Damaged in Transit
+105068,3,Size/Fit Issue
+105094,1,Changed Mind
+105096,1,Changed Mind
+105112,1,Changed Mind
+105137,4,Damaged in Transit
+105162,2,Size/Fit Issue
+105167,3,Damaged in Transit
+105167,4,Damaged in Transit
+105172,1,Changed Mind
+105178,1,Changed Mind
+105190,3,Not as Described
+105211,1,Defective
+105212,1,Size/Fit Issue
+105220,1,Size/Fit Issue
+105225,3,Changed Mind
+105232,3,Defective
+105252,1,Changed Mind
+105278,1,Not as Described
+105289,1,Damaged in Transit
+105290,3,Changed Mind
+105306,1,Not as Described
+105310,2,Changed Mind
+105331,2,Changed Mind
+105377,1,Changed Mind
+105385,1,Damaged in Transit
+105394,3,Damaged in Transit
+105421,1,Changed Mind
+105456,1,Not as Described
+105458,1,Damaged in Transit
+105460,1,Not as Described
+105528,3,Defective
+105552,3,Size/Fit Issue
+105567,1,Damaged in Transit
+105568,1,Damaged in Transit
+105594,3,Size/Fit Issue
+105601,1,Size/Fit Issue
+105640,2,Changed Mind
+105654,1,Defective
+105663,2,Changed Mind
+105679,1,Changed Mind
+105681,3,Defective
+105702,1,Changed Mind
+105715,2,Changed Mind
+105769,4,Not as Described
+105780,2,Changed Mind
+105787,1,Changed Mind
+105802,3,Not as Described
+105809,1,Damaged in Transit
+105835,2,Changed Mind
+105844,1,Changed Mind
+105897,3,Changed Mind
+105969,1,Not as Described
+105972,1,Not as Described
+105973,1,Changed Mind
+106031,2,Defective
+106031,3,Not as Described
+106041,1,Not as Described
+106045,3,Changed Mind
+106047,2,Changed Mind
+106052,1,Changed Mind
+106070,2,Not as Described
+106084,1,Changed Mind
+106090,1,Size/Fit Issue
+106131,2,Size/Fit Issue
+106132,1,Not as Described
+106156,2,Damaged in Transit
+106159,1,Not as Described
+106161,1,Size/Fit Issue
+106178,1,Changed Mind
+106182,1,Changed Mind
+106188,3,Size/Fit Issue
+106189,1,Changed Mind
+106203,4,Damaged in Transit
+106210,2,Damaged in Transit
+106272,1,Not as Described
+106280,1,Size/Fit Issue
+106307,1,Not as Described
+106312,1,Damaged in Transit
+106313,1,Not as Described
+106327,1,Size/Fit Issue
+106344,1,Size/Fit Issue
+106357,1,Not as Described
+106378,1,Not as Described
+106408,1,Defective
+106409,2,Size/Fit Issue
+106412,1,Changed Mind
+106414,2,Size/Fit Issue
+106422,2,Changed Mind
+106452,1,Not as Described
+106462,1,Defective
+106489,1,Changed Mind
+106490,1,Changed Mind
+106495,2,Damaged in Transit
+106507,1,Damaged in Transit
+106549,2,Damaged in Transit
+106554,2,Size/Fit Issue
+106560,1,Damaged in Transit
+106575,2,Size/Fit Issue
+106578,1,Size/Fit Issue
+106581,2,Size/Fit Issue
+106608,2,Damaged in Transit
+106615,3,Size/Fit Issue
+106625,1,Changed Mind
+106635,1,Changed Mind
+106662,3,Size/Fit Issue
+106682,1,Size/Fit Issue
+106684,1,Damaged in Transit
+106688,2,Damaged in Transit
+106690,1,Damaged in Transit
+106705,1,Changed Mind
+106750,1,Changed Mind
+106756,1,Changed Mind
+106760,3,Changed Mind
+106845,1,Damaged in Transit
+106854,3,Changed Mind
+106860,2,Not as Described
+106886,2,Size/Fit Issue
+106957,3,Changed Mind
+107013,1,Damaged in Transit
+107031,1,Damaged in Transit
+107041,3,Not as Described
+107051,1,Defective
+107068,2,Defective
+107071,3,Damaged in Transit
+107092,1,Damaged in Transit
+107146,1,Damaged in Transit
+107175,2,Defective
+107184,1,Damaged in Transit
+107220,2,Defective
+107245,1,Size/Fit Issue
+107265,3,Damaged in Transit
+107296,1,Changed Mind
+107302,1,Changed Mind
+107330,1,Changed Mind
+107333,1,Changed Mind
+107346,1,Defective
+107351,4,Damaged in Transit
+107358,1,Damaged in Transit
+107377,2,Not as Described
+107380,1,Not as Described
+107402,1,Not as Described
+107419,3,Size/Fit Issue
+107460,1,Defective
+107461,1,Changed Mind
+107461,4,Defective
+107462,1,Size/Fit Issue
+107477,2,Changed Mind
+107518,1,Size/Fit Issue
+107541,2,Size/Fit Issue
+107552,2,Size/Fit Issue
+107591,1,Defective
+107599,1,Changed Mind
+107607,1,Not as Described
+107608,1,Changed Mind
+107659,2,Changed Mind
+107733,2,Not as Described
+107741,1,Changed Mind
+107767,1,Not as Described
+107789,2,Damaged in Transit
+107824,3,Changed Mind
+107827,3,Defective
+107832,1,Changed Mind
+107838,1,Not as Described
+107905,1,Changed Mind
+107909,3,Damaged in Transit
+107915,1,Changed Mind
+107929,2,Changed Mind
+107973,1,Damaged in Transit
+108060,2,Damaged in Transit
+108064,1,Size/Fit Issue
+108083,1,Damaged in Transit
+108109,2,Changed Mind
+108142,2,Defective
+108155,1,Not as Described
+108173,1,Defective
+108182,1,Not as Described
+108201,2,Not as Described
+108207,2,Size/Fit Issue
+108209,1,Defective
+108228,1,Defective
+108265,4,Damaged in Transit
+108295,1,Defective
+108302,3,Not as Described
+108312,1,Size/Fit Issue
+108313,1,Changed Mind
+108320,1,Damaged in Transit
+108326,1,Changed Mind
+108368,1,Changed Mind
+108370,2,Size/Fit Issue
+108376,1,Not as Described
+108391,2,Changed Mind
+108405,1,Size/Fit Issue
+108406,3,Size/Fit Issue
+108418,2,Size/Fit Issue
+108441,1,Damaged in Transit
+108448,1,Changed Mind
+108461,1,Size/Fit Issue
+108464,2,Defective
+108468,1,Not as Described
+108488,4,Size/Fit Issue
+108493,1,Damaged in Transit
+108530,1,Damaged in Transit
+108549,1,Changed Mind
+108556,1,Size/Fit Issue
+108581,1,Changed Mind
+108598,2,Changed Mind
+108599,1,Size/Fit Issue
+108636,2,Damaged in Transit
+108664,3,Damaged in Transit
+108671,1,Changed Mind
+108698,1,Size/Fit Issue
+108702,1,Defective
+108707,3,Changed Mind
+108712,1,Damaged in Transit
+108722,1,Damaged in Transit
+108768,2,Defective
+108784,1,Changed Mind
+108805,3,Changed Mind
+108850,1,Changed Mind
+108866,1,Size/Fit Issue
+108881,1,Size/Fit Issue
+108902,1,Not as Described
+108946,1,Changed Mind
+108952,1,Size/Fit Issue
+108955,1,Damaged in Transit
+108985,1,Defective
+109053,1,Defective
+109063,1,Damaged in Transit
+109079,2,Changed Mind
+109084,2,Size/Fit Issue
+109089,1,Damaged in Transit
+109097,1,Changed Mind
+109159,1,Size/Fit Issue
+109209,1,Not as Described
+109244,2,Damaged in Transit
+109251,2,Not as Described
+109275,1,Not as Described
+109285,1,Not as Described
+109306,1,Defective
+109342,4,Defective
+109383,2,Changed Mind
+109388,2,Size/Fit Issue
+109394,3,Defective
+109397,2,Size/Fit Issue
+109411,1,Size/Fit Issue
+109415,1,Changed Mind
+109417,1,Damaged in Transit
+109423,2,Not as Described
+109425,4,Not as Described
+109440,1,Damaged in Transit
+109465,1,Damaged in Transit
+109466,3,Defective
+109467,1,Damaged in Transit
+109517,2,Not as Described
+109536,2,Size/Fit Issue
+109544,1,Defective
+109565,2,Changed Mind
+109575,1,Changed Mind
+109582,3,Changed Mind
+109585,1,Changed Mind
+109654,2,Changed Mind
+109686,1,Size/Fit Issue
+109691,3,Damaged in Transit
+109695,1,Not as Described
+109717,1,Changed Mind
+109738,1,Damaged in Transit
+109745,2,Defective
+109756,3,Defective
+109790,2,Defective
+109807,4,Size/Fit Issue
+109812,1,Not as Described
+109816,1,Changed Mind
+109847,1,Size/Fit Issue
+109848,1,Changed Mind
+109855,1,Changed Mind
+109883,2,Damaged in Transit
+109895,1,Size/Fit Issue
+109905,3,Changed Mind
+109917,1,Changed Mind
+109937,2,Defective
+109972,1,Defective
+109991,1,Changed Mind
+110004,1,Changed Mind
+110018,2,Changed Mind
+110019,1,Defective
+110027,3,Defective
+110028,1,Defective
+110030,1,Size/Fit Issue
+110040,2,Changed Mind
+110046,2,Changed Mind
+110066,1,Defective
+110082,1,Defective
+110095,1,Not as Described
+110109,1,Damaged in Transit
+110123,1,Defective
+110127,1,Defective
+110194,1,Changed Mind
+110194,3,Size/Fit Issue
+110230,1,Changed Mind
+110257,1,Changed Mind
+110268,3,Size/Fit Issue
+110287,1,Size/Fit Issue
+110289,1,Damaged in Transit
+110302,2,Size/Fit Issue
+110310,1,Changed Mind
+110329,2,Not as Described
+110368,1,Not as Described
+110384,2,Changed Mind
+110396,2,Damaged in Transit
+110430,1,Damaged in Transit
+110433,3,Size/Fit Issue
+110467,2,Not as Described
+110477,1,Not as Described
+110486,1,Size/Fit Issue
+110501,1,Changed Mind
+110509,3,Defective
+110527,1,Not as Described
+110528,1,Damaged in Transit
+110532,2,Damaged in Transit
+110559,1,Size/Fit Issue
+110636,1,Not as Described
+110665,1,Size/Fit Issue
+110684,3,Damaged in Transit
+110701,2,Not as Described
+110705,1,Defective
+110712,1,Not as Described
+110717,2,Defective
+110766,1,Damaged in Transit
+110771,2,Not as Described
+110781,3,Changed Mind
+110816,1,Damaged in Transit
+110847,1,Changed Mind
+110855,2,Not as Described
+110856,2,Size/Fit Issue
+110857,1,Changed Mind
+110860,1,Defective
+110868,1,Not as Described
+110908,2,Changed Mind
+110909,1,Size/Fit Issue
+110927,1,Changed Mind
+110928,1,Changed Mind
+110929,2,Damaged in Transit
+110932,1,Not as Described
+110951,2,Damaged in Transit
+110959,1,Size/Fit Issue
+110960,1,Not as Described
+111028,2,Size/Fit Issue
+111052,1,Damaged in Transit
+111053,3,Size/Fit Issue
+111064,1,Changed Mind
+111080,1,Size/Fit Issue
+111088,2,Defective
+111094,1,Size/Fit Issue
+111106,1,Defective
+111115,1,Size/Fit Issue
+111124,1,Not as Described
+111147,3,Defective
+111160,1,Not as Described
+111163,1,Damaged in Transit
+111173,2,Size/Fit Issue
+111267,1,Damaged in Transit
+111277,2,Changed Mind
+111291,1,Changed Mind
+111292,2,Not as Described
+111316,1,Size/Fit Issue
+111347,2,Damaged in Transit
+111350,2,Defective
+111351,2,Size/Fit Issue
+111358,1,Not as Described
+111383,1,Damaged in Transit
+111410,2,Damaged in Transit
+111418,1,Not as Described
+111429,3,Changed Mind
+111465,3,Not as Described
+111484,2,Damaged in Transit
+111489,2,Defective
+111503,2,Damaged in Transit
+111534,1,Changed Mind
+111540,1,Not as Described
+111560,1,Size/Fit Issue
+111579,1,Damaged in Transit
+111590,1,Damaged in Transit
+111635,2,Changed Mind
+111642,1,Size/Fit Issue
+111644,1,Damaged in Transit
+111647,1,Damaged in Transit
+111674,1,Defective
+111689,1,Damaged in Transit
+111701,3,Defective
+111714,1,Damaged in Transit
+111731,1,Not as Described
+111749,2,Not as Described
+111796,1,Not as Described
+111812,1,Defective
+111819,1,Damaged in Transit
+111821,2,Size/Fit Issue
+111824,1,Not as Described
+111828,1,Size/Fit Issue
+111841,1,Changed Mind
+111846,1,Changed Mind
+111859,3,Changed Mind
+111860,2,Defective
+111866,2,Damaged in Transit
+111877,1,Damaged in Transit
+111904,2,Not as Described
+111910,1,Changed Mind
+111933,1,Damaged in Transit
+111961,1,Not as Described
+111979,2,Size/Fit Issue
+112003,1,Defective
+112005,1,Not as Described
+112030,1,Damaged in Transit
+112030,4,Not as Described
+112047,1,Changed Mind
+112049,3,Damaged in Transit
+112057,1,Not as Described
+112078,1,Damaged in Transit
+112092,3,Defective
+112094,1,Size/Fit Issue
+112104,1,Defective
+112114,1,Damaged in Transit
+112114,2,Not as Described
+112115,2,Changed Mind
+112130,1,Damaged in Transit
+112143,4,Not as Described
+112160,2,Changed Mind
+112162,1,Changed Mind
+112186,2,Damaged in Transit
+112232,2,Damaged in Transit
+112252,1,Changed Mind
+112294,2,Not as Described
+112300,1,Defective
+112306,1,Size/Fit Issue
+112307,1,Damaged in Transit
+112352,2,Damaged in Transit
+112378,1,Damaged in Transit
+112386,3,Not as Described
+112413,2,Damaged in Transit
+112413,3,Changed Mind
+112416,2,Changed Mind
+112420,2,Changed Mind
+112426,2,Changed Mind
+112472,2,Damaged in Transit
+112473,2,Size/Fit Issue
+112499,1,Size/Fit Issue
+112515,1,Not as Described
+112523,1,Not as Described
+112526,1,Size/Fit Issue
+112572,1,Defective
+112585,2,Size/Fit Issue
+112597,1,Changed Mind
+112630,2,Damaged in Transit
+112698,2,Size/Fit Issue
+112713,3,Size/Fit Issue
+112717,1,Defective
+112719,1,Changed Mind
+112724,1,Damaged in Transit
+112731,4,Damaged in Transit
+112737,1,Size/Fit Issue
+112751,3,Defective
+112752,1,Changed Mind
+112762,1,Damaged in Transit
+112766,1,Changed Mind
+112771,1,Not as Described
+112800,1,Changed Mind
+112819,3,Changed Mind
+112841,1,Not as Described
+112855,1,Changed Mind
+112855,2,Changed Mind
+112865,2,Size/Fit Issue
+112893,2,Damaged in Transit
+112936,1,Size/Fit Issue
+112961,1,Not as Described
+112963,1,Changed Mind
+112995,2,Changed Mind
+113006,1,Damaged in Transit
+113049,2,Damaged in Transit
+113051,1,Damaged in Transit
+113073,4,Size/Fit Issue
+113090,1,Changed Mind
+113110,1,Damaged in Transit
+113127,2,Damaged in Transit
+113134,1,Size/Fit Issue
+113149,3,Defective
+113170,1,Changed Mind
+113188,1,Defective
+113195,2,Size/Fit Issue
+113195,3,Defective
+113229,2,Not as Described
+113239,2,Size/Fit Issue
+113246,2,Changed Mind
+113263,1,Size/Fit Issue
+113269,1,Size/Fit Issue
+113270,1,Damaged in Transit
+113314,1,Not as Described
+113328,1,Not as Described
+113329,3,Damaged in Transit
+113373,2,Size/Fit Issue
+113377,2,Changed Mind
+113397,2,Not as Described
+113398,1,Damaged in Transit
+113415,1,Not as Described
+113415,3,Changed Mind
+113431,1,Size/Fit Issue
+113434,2,Changed Mind
+113438,3,Damaged in Transit
+113455,1,Not as Described
+113488,1,Not as Described
+113530,1,Changed Mind
+113558,1,Defective
+113579,1,Damaged in Transit
+113589,1,Changed Mind
+113590,2,Not as Described
+113592,1,Not as Described
+113594,1,Size/Fit Issue
+113597,1,Changed Mind
+113600,1,Size/Fit Issue
+113658,1,Size/Fit Issue
+113672,1,Changed Mind
+113677,1,Changed Mind
+113681,1,Not as Described
+113692,1,Size/Fit Issue
+113735,2,Size/Fit Issue
+113774,2,Damaged in Transit
+113814,2,Size/Fit Issue
+113817,1,Not as Described
+113828,3,Not as Described
+113842,1,Not as Described
+113855,2,Not as Described
+113874,3,Size/Fit Issue
+113907,1,Defective
+113922,2,Size/Fit Issue
+113946,1,Not as Described
+113951,1,Damaged in Transit
+113959,1,Defective
+113971,1,Not as Described
+113989,1,Not as Described
+114008,1,Changed Mind
+114015,3,Changed Mind
+114054,1,Not as Described
+114056,1,Defective
+114064,1,Changed Mind
+114087,2,Damaged in Transit
+114107,2,Size/Fit Issue
+114172,1,Damaged in Transit
+114187,3,Size/Fit Issue
+114208,3,Not as Described
+114243,3,Not as Described
+114255,1,Changed Mind
+114285,3,Changed Mind
+114295,1,Changed Mind
+114300,1,Size/Fit Issue
+114304,1,Changed Mind
+114349,1,Damaged in Transit
+114368,1,Defective
+114370,1,Defective
+114381,1,Changed Mind
+114401,1,Size/Fit Issue
+114436,2,Changed Mind
+114445,1,Size/Fit Issue
+114445,2,Not as Described
+114448,1,Damaged in Transit
+114466,1,Not as Described
+114489,1,Not as Described
+114505,1,Defective
+114512,1,Not as Described
+114595,1,Damaged in Transit
+114618,1,Not as Described
+114665,1,Not as Described
+114668,2,Size/Fit Issue
+114671,1,Not as Described
+114673,1,Changed Mind
+114684,2,Changed Mind
+114716,1,Size/Fit Issue
+114725,1,Size/Fit Issue
+114758,1,Damaged in Transit
+114767,1,Defective
+114773,3,Damaged in Transit
+114782,1,Size/Fit Issue
+114788,3,Damaged in Transit
+114797,2,Damaged in Transit
+114800,1,Not as Described
+114827,2,Damaged in Transit
+114861,2,Damaged in Transit
+114882,2,Changed Mind
+114892,3,Changed Mind
+114902,2,Changed Mind
+114905,2,Size/Fit Issue
+114909,1,Damaged in Transit
+114929,2,Not as Described
+114931,3,Changed Mind
+114942,2,Damaged in Transit
+114943,1,Size/Fit Issue
+114946,1,Damaged in Transit
+114981,2,Size/Fit Issue
+115016,1,Size/Fit Issue
+115037,1,Changed Mind
+115049,3,Changed Mind
+115084,1,Size/Fit Issue
+115107,1,Defective
+115115,3,Damaged in Transit
+115138,1,Not as Described
+115139,3,Changed Mind
+115154,1,Changed Mind
+115197,4,Damaged in Transit
+115236,1,Not as Described
+115251,3,Changed Mind
+115256,3,Changed Mind
+115259,1,Damaged in Transit
+115293,1,Changed Mind
+115297,1,Changed Mind
+115302,1,Size/Fit Issue
+115306,3,Size/Fit Issue
+115335,2,Damaged in Transit
+115348,2,Changed Mind
+115356,1,Changed Mind
+115400,1,Damaged in Transit
+115409,3,Size/Fit Issue
+115431,1,Changed Mind
+115461,1,Damaged in Transit
+115481,1,Damaged in Transit
+115487,1,Defective
+115498,2,Damaged in Transit
+115541,2,Changed Mind
+115555,1,Size/Fit Issue
+115562,1,Changed Mind
+115562,2,Not as Described
+115571,1,Size/Fit Issue
+115579,1,Changed Mind
+115627,1,Size/Fit Issue
+115659,1,Damaged in Transit
+115673,1,Size/Fit Issue
+115696,1,Not as Described
+115703,1,Size/Fit Issue
+115718,3,Size/Fit Issue
+115721,4,Size/Fit Issue
+115770,3,Size/Fit Issue
+115793,2,Not as Described
+115808,1,Changed Mind
+115838,1,Size/Fit Issue
+115843,1,Size/Fit Issue
+115861,1,Changed Mind
+115864,1,Size/Fit Issue
+115871,4,Changed Mind
+115895,1,Damaged in Transit
+115899,2,Not as Described
+115920,3,Size/Fit Issue
+115937,1,Changed Mind
+115962,1,Size/Fit Issue
+115965,3,Not as Described
+116024,3,Defective
+116034,1,Size/Fit Issue
+116038,1,Damaged in Transit
+116041,1,Not as Described
+116062,1,Size/Fit Issue
+116104,1,Damaged in Transit
+116122,1,Damaged in Transit
+116125,1,Damaged in Transit
+116134,2,Changed Mind
+116143,2,Size/Fit Issue
+116159,1,Size/Fit Issue
+116224,1,Not as Described
+116235,2,Changed Mind
+116242,2,Size/Fit Issue
+116264,1,Size/Fit Issue
+116299,1,Defective
+116329,1,Size/Fit Issue
+116344,1,Damaged in Transit
+116355,1,Damaged in Transit
+116360,2,Damaged in Transit
+116367,1,Size/Fit Issue
+116379,2,Not as Described
+116399,1,Defective
+116400,1,Size/Fit Issue
+116401,1,Defective
+116411,1,Damaged in Transit
+116428,1,Not as Described
+116438,4,Size/Fit Issue
+116439,1,Changed Mind
+116444,1,Changed Mind
+116457,1,Damaged in Transit
+116467,1,Damaged in Transit
+116489,1,Size/Fit Issue
+116518,2,Damaged in Transit
+116539,4,Size/Fit Issue
+116558,1,Changed Mind
+116565,1,Defective
+116582,2,Not as Described
+116592,2,Size/Fit Issue
+116613,3,Damaged in Transit
+116701,1,Defective
+116734,1,Size/Fit Issue
+116752,1,Damaged in Transit
+116761,2,Size/Fit Issue
+116778,1,Changed Mind
+116791,2,Not as Described
+116809,3,Not as Described
+116849,1,Size/Fit Issue
+116852,2,Damaged in Transit
+116910,1,Damaged in Transit
+116929,1,Damaged in Transit
+116945,1,Not as Described
+116963,2,Not as Described
+116975,1,Size/Fit Issue
+116982,2,Damaged in Transit
+116991,1,Damaged in Transit
+117020,1,Changed Mind
+117065,1,Not as Described
+117068,2,Size/Fit Issue
+117079,1,Not as Described
+117102,1,Defective
+117140,1,Damaged in Transit
+117149,1,Damaged in Transit
+117158,2,Not as Described
+117172,1,Size/Fit Issue
+117175,1,Damaged in Transit
+117194,1,Defective
+117203,3,Damaged in Transit
+117231,3,Size/Fit Issue
+117265,1,Changed Mind
+117274,2,Changed Mind
+117280,2,Damaged in Transit
+117292,2,Not as Described
+117292,4,Changed Mind
+117302,2,Damaged in Transit
+117308,2,Changed Mind
+117318,1,Not as Described
+117331,2,Damaged in Transit
+117341,3,Size/Fit Issue
+117371,4,Size/Fit Issue
+117374,1,Damaged in Transit
+117381,3,Damaged in Transit
+117409,4,Not as Described
+117414,2,Changed Mind
+117417,2,Not as Described
+117448,1,Damaged in Transit
+117462,2,Changed Mind
+117471,2,Changed Mind
+117513,2,Damaged in Transit
+117528,2,Not as Described
+117529,1,Not as Described
+117542,3,Damaged in Transit
+117569,1,Damaged in Transit
+117608,2,Defective
+117656,1,Damaged in Transit
+117664,1,Changed Mind
+117690,3,Defective
+117711,1,Size/Fit Issue
+117722,2,Damaged in Transit
+117742,1,Not as Described
+117762,1,Damaged in Transit
+117771,1,Not as Described
+117775,1,Changed Mind
+117780,1,Defective
+117855,2,Damaged in Transit
+117870,1,Size/Fit Issue
+117881,1,Damaged in Transit
+117886,1,Changed Mind
+117919,1,Damaged in Transit
+117938,1,Changed Mind
+117939,1,Damaged in Transit
+117940,2,Changed Mind
+117961,1,Defective
+117963,2,Size/Fit Issue
+117982,1,Size/Fit Issue
+118010,1,Damaged in Transit
+118080,2,Size/Fit Issue
+118086,1,Changed Mind
+118089,1,Not as Described
+118106,3,Changed Mind
+118168,1,Damaged in Transit
+118169,1,Changed Mind
+118204,2,Defective
+118234,1,Size/Fit Issue
+118246,2,Not as Described
+118292,1,Size/Fit Issue
+118304,3,Defective
+118315,2,Not as Described
+118317,1,Changed Mind
+118325,1,Not as Described
+118355,1,Size/Fit Issue
+118355,2,Defective
+118358,2,Not as Described
+118358,4,Damaged in Transit
+118369,2,Changed Mind
+118400,1,Not as Described
+118411,3,Not as Described
+118442,1,Defective
+118471,2,Size/Fit Issue
+118491,3,Not as Described
+118514,1,Changed Mind
+118520,1,Not as Described
+118531,1,Damaged in Transit
+118556,2,Defective
+118564,1,Damaged in Transit
+118572,1,Changed Mind
+118629,1,Defective
+118648,1,Damaged in Transit
+118662,1,Damaged in Transit
+118672,1,Size/Fit Issue
+118673,1,Damaged in Transit
+118680,1,Damaged in Transit
+118700,2,Defective
+118721,1,Changed Mind
+118725,1,Changed Mind
+118739,1,Damaged in Transit
+118742,2,Damaged in Transit
+118751,1,Not as Described
+118763,1,Defective
+118769,2,Damaged in Transit
+118803,1,Damaged in Transit
+118809,1,Not as Described
+118811,1,Changed Mind
+118869,2,Changed Mind
+118871,1,Changed Mind
+118886,1,Damaged in Transit
+118888,1,Damaged in Transit
+118902,1,Changed Mind
+118912,1,Not as Described
+118921,1,Size/Fit Issue
+118922,1,Defective
+118933,3,Defective
+118951,1,Damaged in Transit
+118954,1,Not as Described
+118993,2,Not as Described
+119010,1,Not as Described
+119021,2,Changed Mind
+119048,2,Size/Fit Issue
+119057,1,Damaged in Transit
+119062,2,Changed Mind
+119066,1,Size/Fit Issue
+119073,2,Not as Described
+119073,4,Size/Fit Issue
+119112,2,Size/Fit Issue
+119132,1,Not as Described
+119141,1,Damaged in Transit
+119145,1,Not as Described
+119153,1,Changed Mind
+119154,1,Not as Described
+119193,4,Size/Fit Issue
+119206,1,Not as Described
+119208,1,Defective
+119252,2,Damaged in Transit
+119255,1,Damaged in Transit
+119257,4,Changed Mind
+119263,2,Not as Described
+119265,1,Damaged in Transit
+119290,1,Changed Mind
+119332,1,Not as Described
+119365,1,Size/Fit Issue
+119400,1,Changed Mind
+119403,2,Not as Described
+119413,2,Changed Mind
+119423,1,Changed Mind
+119424,3,Not as Described
+119431,3,Size/Fit Issue
+119443,2,Not as Described
+119446,1,Not as Described
+119461,2,Changed Mind
+119464,1,Size/Fit Issue
+119476,1,Changed Mind
+119493,1,Damaged in Transit
+119506,1,Changed Mind
+119543,1,Changed Mind
+119573,2,Changed Mind
+119595,1,Changed Mind
+119622,3,Size/Fit Issue
+119633,2,Changed Mind
+119643,1,Changed Mind
+119676,1,Changed Mind
+119714,1,Changed Mind
+119718,1,Size/Fit Issue
+119723,2,Size/Fit Issue
+119725,1,Damaged in Transit
+119728,2,Defective
+119733,1,Size/Fit Issue
+119763,1,Size/Fit Issue
+119776,2,Not as Described
+119786,1,Not as Described
+119815,2,Not as Described
+119815,3,Defective
+119824,2,Changed Mind
+119830,1,Changed Mind
+119833,2,Size/Fit Issue
+119843,3,Not as Described
+119854,3,Defective
+119886,4,Defective
+119893,2,Changed Mind
+119901,2,Size/Fit Issue
+119939,2,Defective
+119941,2,Damaged in Transit
+119984,1,Size/Fit Issue
+120007,4,Defective
+120050,1,Changed Mind
+120058,2,Not as Described
+120065,1,Not as Described
+120086,3,Changed Mind
+120092,1,Damaged in Transit
+120103,2,Size/Fit Issue
+120117,1,Not as Described
+120133,2,Not as Described
+120153,1,Changed Mind
+120154,1,Changed Mind
+120186,1,Defective
+120200,1,Size/Fit Issue
+120222,1,Not as Described
+120234,4,Size/Fit Issue
+120266,1,Damaged in Transit
+120266,2,Damaged in Transit
+120295,1,Size/Fit Issue
+120314,2,Changed Mind
+120358,1,Damaged in Transit
+120377,2,Changed Mind
+120393,1,Damaged in Transit
+120395,4,Damaged in Transit
+120431,1,Not as Described
+120459,2,Not as Described
+120464,3,Damaged in Transit
+120503,2,Damaged in Transit
+120505,3,Size/Fit Issue
+120512,3,Size/Fit Issue
+120527,4,Changed Mind
+120529,3,Not as Described
+120547,1,Changed Mind
+120566,2,Changed Mind
+120578,2,Size/Fit Issue
+120608,1,Not as Described
+120608,3,Not as Described
+120612,2,Not as Described
+120625,2,Damaged in Transit
+120633,1,Defective
+120634,3,Not as Described
+120656,1,Damaged in Transit
+120672,1,Changed Mind
+120701,2,Changed Mind
+120747,1,Changed Mind
+120752,2,Damaged in Transit
+120788,1,Damaged in Transit
+120811,1,Changed Mind
+120817,1,Size/Fit Issue
+120837,2,Not as Described
+120837,4,Changed Mind
+120855,1,Defective
+120857,1,Changed Mind
+120879,1,Not as Described
+120891,1,Size/Fit Issue
+120930,4,Defective
+120950,1,Size/Fit Issue
+120965,3,Changed Mind
+120969,3,Size/Fit Issue
+120971,1,Size/Fit Issue
+120990,1,Not as Described
+120996,1,Changed Mind
+121009,3,Not as Described
+121014,1,Changed Mind
+121038,2,Changed Mind
+121083,4,Changed Mind
+121103,1,Size/Fit Issue
+121111,2,Size/Fit Issue
+121118,4,Damaged in Transit
+121124,2,Not as Described
+121163,2,Size/Fit Issue
+121176,1,Size/Fit Issue
+121186,1,Changed Mind
+121191,1,Changed Mind
+121191,2,Size/Fit Issue
+121196,1,Not as Described
+121200,3,Not as Described
+121204,1,Damaged in Transit
+121229,2,Changed Mind
+121236,1,Changed Mind
+121250,1,Damaged in Transit
+121251,3,Changed Mind
+121274,1,Damaged in Transit
+121285,1,Not as Described
+121347,1,Damaged in Transit
+121353,3,Not as Described
+121388,1,Changed Mind
+121401,1,Damaged in Transit
+121409,1,Defective
+121423,1,Changed Mind
+121423,2,Changed Mind
+121432,1,Changed Mind
+121434,1,Damaged in Transit
+121454,1,Defective
+121458,1,Defective
+121460,1,Size/Fit Issue
+121469,1,Not as Described
+121486,1,Defective
+121488,2,Changed Mind
+121544,1,Defective
+121549,1,Damaged in Transit
+121579,1,Size/Fit Issue
+121589,2,Not as Described
+121638,1,Changed Mind
+121682,2,Not as Described
+121702,1,Size/Fit Issue
+121705,2,Not as Described
+121709,1,Damaged in Transit
+121746,1,Size/Fit Issue
+121771,4,Changed Mind
+121792,1,Not as Described
+121806,2,Not as Described
+121814,1,Changed Mind
+121821,3,Damaged in Transit
+121832,1,Not as Described
+121870,1,Not as Described
+121894,1,Damaged in Transit
+121924,2,Size/Fit Issue
+121975,3,Size/Fit Issue
+121977,1,Not as Described
+122009,1,Changed Mind
+122010,2,Damaged in Transit
+122047,2,Changed Mind
+122049,2,Damaged in Transit
+122050,1,Defective
+122069,1,Not as Described
+122086,2,Changed Mind
+122091,1,Size/Fit Issue
+122106,1,Size/Fit Issue
+122108,3,Size/Fit Issue
+122112,2,Damaged in Transit
+122115,2,Changed Mind
+122119,1,Not as Described
+122120,1,Not as Described
+122152,1,Damaged in Transit
+122163,1,Defective
+122178,1,Not as Described
+122181,3,Not as Described
+122205,2,Changed Mind
+122234,3,Size/Fit Issue
+122274,1,Defective
+122282,1,Not as Described
+122315,1,Not as Described
+122318,2,Changed Mind
+122387,2,Damaged in Transit
+122453,1,Changed Mind
+122461,2,Not as Described
+122464,1,Not as Described
+122476,2,Damaged in Transit
+122486,1,Damaged in Transit
+122555,2,Size/Fit Issue
+122558,1,Changed Mind
+122562,1,Not as Described
+122598,1,Changed Mind
+122634,2,Changed Mind
+122649,1,Size/Fit Issue
+122660,1,Not as Described
+122724,1,Damaged in Transit
+122726,1,Size/Fit Issue
+122729,1,Changed Mind
+122739,1,Size/Fit Issue
+122804,1,Damaged in Transit
+122809,2,Changed Mind
+122819,2,Damaged in Transit
+122832,1,Damaged in Transit
+122861,1,Not as Described
+122877,3,Not as Described
+122887,3,Damaged in Transit
+122895,1,Defective
+122897,1,Size/Fit Issue
+122929,1,Changed Mind
+122933,1,Defective
+122942,3,Changed Mind
+122978,1,Size/Fit Issue
+122983,2,Size/Fit Issue
+122999,2,Not as Described
+123029,2,Size/Fit Issue
+123035,1,Not as Described
+123040,3,Changed Mind
+123042,2,Size/Fit Issue
+123073,1,Damaged in Transit
+123120,1,Damaged in Transit
+123130,1,Changed Mind
+123132,1,Damaged in Transit
+123142,1,Damaged in Transit
+123210,1,Damaged in Transit
+123265,2,Damaged in Transit
+123278,1,Damaged in Transit
+123300,1,Size/Fit Issue
+123326,1,Size/Fit Issue
+123404,1,Size/Fit Issue
+123428,1,Size/Fit Issue
+123445,1,Damaged in Transit
+123465,1,Not as Described
+123479,1,Defective
+123482,1,Damaged in Transit
+123486,2,Not as Described
+123500,1,Damaged in Transit
+123524,1,Defective
+123561,1,Changed Mind
+123584,2,Changed Mind
+123586,1,Changed Mind
+123600,1,Damaged in Transit
+123633,1,Changed Mind
+123643,1,Changed Mind
+123645,2,Changed Mind
+123650,2,Size/Fit Issue
+123658,1,Damaged in Transit
+123680,1,Size/Fit Issue
+123689,1,Changed Mind
+123717,2,Damaged in Transit
+123736,2,Changed Mind
+123759,4,Damaged in Transit
+123771,1,Not as Described
+123828,1,Damaged in Transit
+123894,1,Changed Mind
+123900,2,Defective
+123905,2,Defective
+123928,1,Damaged in Transit
+123936,1,Damaged in Transit
+123943,2,Changed Mind
+123943,3,Changed Mind
+123949,1,Changed Mind
+123979,2,Not as Described
+123980,2,Size/Fit Issue
+124001,2,Not as Described
+124010,2,Defective
+124012,1,Defective
+124043,1,Size/Fit Issue
+124048,1,Not as Described
+124053,2,Not as Described
+124057,2,Not as Described
+124095,1,Size/Fit Issue
+124109,1,Size/Fit Issue
+124111,1,Damaged in Transit
+124145,1,Not as Described
+124179,2,Changed Mind
+124201,1,Size/Fit Issue
+124203,2,Changed Mind
+124208,1,Changed Mind
+124233,2,Size/Fit Issue
+124262,1,Size/Fit Issue
+124274,2,Defective
+124301,1,Size/Fit Issue
+124334,1,Size/Fit Issue
+124351,3,Damaged in Transit
+124395,1,Damaged in Transit
+124416,4,Defective
+124423,2,Size/Fit Issue
+124428,3,Not as Described
+124469,3,Defective
+124501,2,Size/Fit Issue
+124516,1,Damaged in Transit
+124526,2,Defective
+124527,1,Not as Described
+124536,1,Damaged in Transit
+124559,2,Changed Mind
+124567,1,Size/Fit Issue
+124568,1,Damaged in Transit
+124587,1,Changed Mind
+124591,1,Not as Described
+124601,2,Changed Mind
+124613,1,Size/Fit Issue
+124629,1,Damaged in Transit
+124631,3,Size/Fit Issue
+124636,1,Not as Described
+124643,2,Changed Mind
+124653,1,Changed Mind
+124656,1,Damaged in Transit
+124665,1,Changed Mind
+124677,2,Changed Mind
+124683,1,Not as Described
+124693,1,Damaged in Transit
+124696,2,Size/Fit Issue
+124709,1,Damaged in Transit
+124720,2,Size/Fit Issue
+124724,1,Damaged in Transit
+124725,1,Not as Described
+124729,1,Damaged in Transit
+124737,1,Not as Described
+124739,2,Size/Fit Issue
+124752,1,Damaged in Transit
+124753,1,Size/Fit Issue
+124764,1,Size/Fit Issue
+124793,3,Size/Fit Issue
+124799,4,Defective
+124804,2,Size/Fit Issue
+124806,1,Not as Described
+124834,1,Size/Fit Issue
+124841,3,Defective
+124846,2,Changed Mind
+124857,1,Not as Described
+124882,3,Damaged in Transit
+124888,2,Defective
+124889,1,Size/Fit Issue
+124890,2,Damaged in Transit
+124898,3,Not as Described
+124903,2,Changed Mind
+124909,1,Size/Fit Issue
+124954,1,Changed Mind
+124977,1,Not as Described
+124980,1,Damaged in Transit
+125002,1,Damaged in Transit
+125030,1,Not as Described
+125045,2,Changed Mind
+125070,1,Changed Mind
+125070,3,Damaged in Transit
+125083,2,Changed Mind
+125087,4,Defective
+125116,2,Size/Fit Issue
+125184,1,Size/Fit Issue
+125189,1,Defective
+125224,1,Changed Mind
+125263,3,Not as Described
+125274,3,Size/Fit Issue
+125276,1,Changed Mind
+125298,1,Not as Described
+125312,2,Size/Fit Issue
+125334,1,Not as Described
+125338,1,Size/Fit Issue
+125386,1,Not as Described
+125408,1,Changed Mind
+125415,3,Defective
+125416,2,Defective
+125443,1,Changed Mind
+125449,2,Size/Fit Issue
+125461,1,Damaged in Transit
+125463,1,Changed Mind
+125477,1,Changed Mind
+125482,1,Size/Fit Issue
+125505,2,Changed Mind
+125513,1,Changed Mind
+125518,1,Changed Mind
+125536,3,Not as Described
+125578,1,Changed Mind
+125622,1,Not as Described
+125638,1,Damaged in Transit
+125639,1,Changed Mind
+125648,1,Damaged in Transit
+125664,1,Size/Fit Issue
+125707,1,Size/Fit Issue
+125721,1,Damaged in Transit
+125728,1,Not as Described
+125732,1,Changed Mind
+125788,2,Damaged in Transit
+125792,1,Not as Described
+125799,1,Damaged in Transit
+125890,1,Changed Mind
+125901,2,Defective
+125904,1,Not as Described
+125905,2,Changed Mind
+125908,1,Changed Mind
+125955,1,Not as Described
+125980,3,Not as Described
+125999,1,Damaged in Transit
+126041,1,Size/Fit Issue
+126056,2,Defective
+126106,3,Size/Fit Issue
+126116,1,Changed Mind
+126119,1,Not as Described
+126129,2,Damaged in Transit
+126131,1,Defective
+126154,1,Changed Mind
+126201,2,Damaged in Transit
+126217,1,Damaged in Transit
+126236,2,Changed Mind
+126244,3,Size/Fit Issue
+126279,2,Changed Mind
+126300,1,Damaged in Transit
+126356,1,Changed Mind
+126377,1,Changed Mind
+126408,4,Damaged in Transit
+126413,2,Changed Mind
+126442,4,Changed Mind
+126490,3,Changed Mind
+126510,3,Changed Mind
+126540,1,Defective
+126556,1,Not as Described
+126640,1,Not as Described
+126709,2,Damaged in Transit

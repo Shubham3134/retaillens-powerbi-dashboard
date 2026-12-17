@@ -1,0 +1,26 @@
+StoreID,StoreName,City,State,Region,StoreType
+1,RetailLens Delhi Mall,Delhi,Delhi,North,Mall
+2,RetailLens Delhi High Street,Delhi,Delhi,North,High Street
+3,RetailLens Gurugram High Street,Gurugram,Haryana,North,High Street
+4,RetailLens Lucknow High Street,Lucknow,Uttar Pradesh,North,High Street
+5,RetailLens Jaipur High Street,Jaipur,Rajasthan,North,High Street
+6,RetailLens Chandigarh High Street,Chandigarh,Chandigarh,North,High Street
+7,RetailLens Bengaluru Mall,Bengaluru,Karnataka,South,Mall
+8,RetailLens Bengaluru High Street,Bengaluru,Karnataka,South,High Street
+9,RetailLens Chennai Mall,Chennai,Tamil Nadu,South,Mall
+10,RetailLens Chennai High Street,Chennai,Tamil Nadu,South,High Street
+11,RetailLens Hyderabad Mall,Hyderabad,Telangana,South,Mall
+12,RetailLens Hyderabad High Street,Hyderabad,Telangana,South,High Street
+13,RetailLens Kochi High Street,Kochi,Kerala,South,High Street
+14,RetailLens Mumbai Mall,Mumbai,Maharashtra,West,Mall
+15,RetailLens Mumbai High Street,Mumbai,Maharashtra,West,High Street
+16,RetailLens Pune Mall,Pune,Maharashtra,West,Mall
+17,RetailLens Pune High Street,Pune,Maharashtra,West,High Street
+18,RetailLens Ahmedabad High Street,Ahmedabad,Gujarat,West,High Street
+19,RetailLens Indore High Street,Indore,Madhya Pradesh,West,High Street
+20,RetailLens Kolkata Mall,Kolkata,West Bengal,East,Mall
+21,RetailLens Kolkata High Street,Kolkata,West Bengal,East,High Street
+22,RetailLens Patna High Street,Patna,Bihar,East,High Street
+23,RetailLens Bhubaneswar High Street,Bhubaneswar,Odisha,East,High Street
+24,RetailLens Guwahati High Street,Guwahati,Assam,East,High Street
+25,RetailLens Online,Online,Online,Online,E-commerce

@@ -1,0 +1,52 @@
+ProductID,ProductName,SubCategory,Category,Brand,ListPrice,UnitCost
+1,Galaxy M-Series 5G,Mobiles,Electronics,Xiaomi,15999,14679.0
+2,Redmi Note Pro,Mobiles,Electronics,Lenovo,18999,17014.0
+3,iPhone 15,Mobiles,Electronics,Apple,69999,59244.0
+4,OnePlus Nord,Mobiles,Electronics,Sony,27999,25516.0
+5,IdeaPad Slim 3,Laptops,Electronics,HP,45999,42173.0
+6,Vivobook 15,Laptops,Electronics,Xiaomi,41999,37721.0
+7,MacBook Air M2,Laptops,Electronics,Apple,99900,85894.0
+8,Pavilion 14,Laptops,Electronics,Sony,62999,56706.0
+9,Wireless Earbuds,Audio,Electronics,Sony,1999,1755.0
+10,Bluetooth Speaker,Audio,Electronics,boAt,2999,2582.0
+11,Noise-Cancel Headphones,Audio,Electronics,Samsung,8999,7596.0
+12,Soundbar 2.1,Audio,Electronics,Apple,11999,10201.0
+13,Power Bank 20000mAh,Accessories,Electronics,Asus,1499,1337.0
+14,USB-C Charger 65W,Accessories,Electronics,OnePlus,1799,1483.0
+15,Smartwatch,Accessories,Electronics,Asus,3499,3183.0
+16,Laptop Bag,Accessories,Electronics,HP,1299,1183.0
+17,Mixer Grinder 750W,Kitchen,Home Appliances,LG,3499,2763.0
+18,Air Fryer 4L,Kitchen,Home Appliances,Philips,6999,5438.0
+19,Microwave 25L,Kitchen,Home Appliances,Havells,11499,9631.0
+20,Induction Cooktop,Kitchen,Home Appliances,Whirlpool,2799,2357.0
+21,Ceiling Fan BLDC,Cooling,Home Appliances,LG,3999,3067.0
+22,Air Cooler 50L,Cooling,Home Appliances,Havells,8999,6852.0
+23,Split AC 1.5T,Cooling,Home Appliances,LG,38999,30898.0
+24,Refrigerator 260L,Large Appliances,Home Appliances,Voltas,26999,22761.0
+25,Washing Machine 7kg,Large Appliances,Home Appliances,Voltas,21999,18198.0
+26,LED TV 43in,Large Appliances,Home Appliances,LG,27999,21041.0
+27,Ergonomic Chair,Office Furniture,Furniture,Nilkamal,8999,5736.0
+28,Study Table,Office Furniture,Furniture,Godrej Interio,6499,4639.0
+29,Bookshelf,Office Furniture,Furniture,Wakefit,4999,3207.0
+30,3-Seater Sofa,Home Furniture,Furniture,Nilkamal,24999,17546.0
+31,Queen Bed,Home Furniture,Furniture,Nilkamal,21999,14583.0
+32,Dining Set 4,Home Furniture,Furniture,Wakefit,18999,11936.0
+33,Wardrobe 2-Door,Home Furniture,Furniture,Wakefit,15999,11851.0
+34,Cotton Shirt,Men,Clothing,H&M,1299,800.0
+35,Slim Jeans,Men,Clothing,H&M,1799,1081.0
+36,Polo T-Shirt,Men,Clothing,W,799,459.0
+37,Winter Jacket,Men,Clothing,H&M,2999,1537.0
+38,Kurta Set,Women,Clothing,Levi's,1999,1026.0
+39,Saree,Women,Clothing,Peter England,2499,1510.0
+40,Western Dress,Women,Clothing,Peter England,1699,831.0
+41,Leggings Pack,Women,Clothing,W,699,417.0
+42,Kids T-Shirt Pack,Kids,Clothing,Levi's,899,420.0
+43,School Shoes,Kids,Clothing,Allen Solly,1299,617.0
+44,Kids Jacket,Kids,Clothing,Biba,1499,911.0
+45,Notebook Pack (6),Stationery,Office Supplies,Epson,349,252.0
+46,Gel Pen Box,Stationery,Office Supplies,Epson,199,154.0
+47,Sticky Notes,Stationery,Office Supplies,Cello,149,112.0
+48,A4 Paper Ream,Stationery,Office Supplies,Canon,399,260.0
+49,Ink Tank Printer,Printers & Ink,Office Supplies,Epson,12999,8065.0
+50,Ink Bottle Set,Printers & Ink,Office Supplies,Epson,899,654.0
+51,Laser Toner,Printers & Ink,Office Supplies,Cello,2499,1745.0
